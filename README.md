@@ -1,8 +1,8 @@
 # Lucas Palacios Kantor
 
-**Engineering Manager en [Buk](https://www.buk.cl/)** · Santiago, Chile · [LinkedIn](https://www.linkedin.com/in/lpalaciosk/) · [Correo](mailto:lpalacios1@uc.cl)
+Actualmente soy **Engineering Manager en [Buk](https://www.buk.cl/)** y lidero un equipo de ingeniería de Seguridad y Salud en el Trabajo (SST). Ayudamos a las empresas a saber qué requisitos tienen pendientes, a quiénes les aplican y qué documentos están por vencer.
 
-El 1 de abril de 2026 pasé de Semi-Senior Software Engineer a **Engineering Manager** en Buk. Lidero un equipo de ingeniería de Seguridad y Salud en el Trabajo (SST). Ayudamos a las empresas a saber qué requisitos tienen pendientes, a quiénes les aplican y qué documentos están por vencer.
+Santiago, Chile · [LinkedIn](https://www.linkedin.com/in/lpalaciosk/) · [Correo](mailto:lpalacios1@uc.cl)
 
 ## Cómo trabajo con el equipo
 
@@ -12,15 +12,27 @@ Quiero que cada persona del equipo pueda tomar decisiones técnicas y explicar p
 
 ## Lo que he construido en Buk
 
-- **Registro de evidencias.** Trabajé desde el diseño de los datos hasta las pantallas para asignar requisitos a personas y empresas, cargar documentos y avisar antes de que venzan.
+- **Registro de evidencias.** Desarrollé avisos de vencimiento para que las empresas puedan renovar la documentación a tiempo.
 - **Seguimiento del cumplimiento.** Implementé el cálculo de estadísticas por fecha para que los equipos puedan ver cómo evoluciona el cumplimiento de sus requisitos.
 - **Inspecciones.** Contribuí a la programación de inspecciones periódicas y a definir quién puede realizarlas.
 
 Una forma en que uso **IA** es para compartir conocimiento entre equipos. Creé una guía para que un asistente de programación ayude a otros desarrolladores a diseñar una integración. Por ejemplo, cómo usar la firma de un documento como evidencia de que se cumplió un requisito.
 
-## Antes de Buk
+## Experiencia previa
 
-Trabajé en backend y frontend en **Buda.com**. En **Noosa** empecé como practicante y seguí como freelance desarrollando y manteniendo una plataforma de automatización de diagnósticos.
+### Semi-Senior Software Engineer en Buk
+
+Desarrollé funcionalidades de gestión de activos y participé en la creación del registro de evidencias de SST. Trabajé en el modelo de datos y en los formularios para asignar requisitos y registrar documentos.
+
+### Junior Software Engineer en Buda.com
+
+Trabajé en el backend y el frontend de la plataforma.
+
+### Practicante y Software Engineer freelance en Noosa
+
+Durante mi práctica ayudé a desarrollar una plataforma de automatización de diagnósticos. Luego seguí trabajando en su mantenimiento como freelance.
+
+## Formación
 
 Estudié Ingeniería Civil Industrial con un diploma en Tecnologías de la Información. Egresé en 2024 con distinción. Hablo español e inglés.
 
